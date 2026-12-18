@@ -112,7 +112,7 @@ class _AccesoPageState extends State<AccesoPage> {
                       // Comprobamos si esta vacio
                       if (valor == null || valor.isEmpty) {
                         return "Introduce un PIN";
-                      }
+                      } 
                       // ¿No tiene 4 caracteres o no son números?
                       // int.tryParse devuelve null si no se puede convertir.
                       if (valor.length != 4 || int.tryParse(valor) == null) {
